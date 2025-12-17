@@ -164,41 +164,36 @@ export const dishes: Dish[] = [
     {
         id: "lahmacun",
         name: "Lahmacun",
-        description: "İncecik açılmış hamur üzerine zırh kıyması, sebze ve baharat karışımının yayılmasıyla taş fırında pişirilen, limon ve maydanozla servis edilen eşsiz lezzet.",
+        description: "İncecik açılmış hamur üzerine zırh kıyması, sebze ve özel baharatlarla hazırlanan harcın yayılmasıyla taş fırında pişirilen eşsiz lezzet.",
         imageUrl: "/images/lahmacun.png",
-        category: "Hamur İşi",
+        category: "Ana Yemek",
         isFeatured: true,
         recipe: {
-            prepTime: "45 dk",
+            prepTime: "60 dk",
             cookTime: "10 dk",
             servings: "10 Adet",
             ingredients: [
-                "500 gr kuzu kıyma (orta yağlı)",
+                "500 gr kıyma (kuzu-dana karışık)",
                 "4 adet soğan",
                 "2 diş sarımsak",
                 "3 adet domates",
-                "4 adet yeşil biber",
-                "1 demet maydanoz",
-                "1 yemek kaşığı biber salçası",
-                "1 tatlı kaşığı pul biber (isot)",
-                "Tuz, Karabiber",
-                "Hamuru için: Un, su, tuz, maya"
+                "2 adet kapya biber",
+                "Maydanoz",
+                "İsot, karabiber, tuz, salça"
             ],
             instructions: [
                 "Sebzeleri çok ince kıyın veya robottan geçirin.",
-                "Kıyma, sebzeler ve baharatları iyice yoğurun.",
-                "Hamuru hazırlayıp mayalandırın ve ceviz büyüklüğünde bezeler alın.",
-                "Bezeleri çok ince açın.",
-                "Harcı hamurun üzerine ince bir tabaka halinde yayın.",
-                "Taş fırında veya evde yüksek dereceli fırında pişirin.",
-                "Limon ve maydanoz ile sıcak servis yapın."
+                "Kıyma, sebzeler ve baharatları karıştırıp harcı hazırlayın.",
+                "Hamuru incecik açın.",
+                "Harcı hamurun üzerine yayın.",
+                "Taş fırında veya evde yüksek dereceli fırında pişirin."
             ]
         }
     },
     {
         id: "patlicanli-kebap",
         name: "Patlıcanlı Kebap",
-        description: "Urfa'nın tescilli lezzeti. Zırh kıyması köftelerin ve patlıcan dilimlerinin şişe dizilip kömür ateşinde pişirilmesiyle hazırlanır.",
+        description: "Birecik patlıcanı ve özel zırh kıymasının şişe dizilerek kömür ateşinde pişmesiyle hazırlanan, Urfa'nın vazgeçilmez lezzeti.",
         imageUrl: "/images/patlicanli-kebap.png",
         category: "Ana Yemek",
         isFeatured: true,
@@ -207,25 +202,24 @@ export const dishes: Dish[] = [
             cookTime: "20 dk",
             servings: "4 Kişilik",
             ingredients: [
-                "1 kg kemer patlıcan",
-                "750 gr kuzu kıyma (zırh)",
-                "Tuz, Karabiber",
-                "Servis için: Lavaş, közlenmiş biber ve domates"
+                "1 kg patlıcan (kemer patlıcan)",
+                "750 gr zırh kıyması (kuzu)",
+                "Tuz, karabiber",
+                "Domates, biber (közlemek için)"
             ],
             instructions: [
-                "Patlıcanları 2-3 parmak kalınlığında dilimleyin.",
-                "Kıymayı tuz ve karabiberle yoğurup ceviz büyüklüğünde köfteler hazırlayın.",
-                "Şişe bir patlıcan bir köfte olacak şekilde dizin.",
-                "Kömür ateşinde patlıcanlar yumuşayana kadar çevirerek pişirin.",
-                "Pişen kebabı bir tepsiye alıp üzerini kapatarak terletin (patlıcanların kabuğu kolay soyulsun diye).",
-                "Lavaş ekmeği ile servis yapın."
+                "Patlıcanları dilimleyin.",
+                "Kıymayı tuz ve karabiberle yoğurun.",
+                "Şişe bir patlıcan, bir köfte olacak şekilde dizin.",
+                "Kömür ateşinde çevirerek pişirin.",
+                "Közlenmiş sebzelerle servis yapın."
             ]
         }
     },
     {
         id: "lebeni",
         name: "Lebeni",
-        description: "Yoğurt, dövme buğday ve nohutla yapılan, soğuk içilen ferahlatıcı bir çorba.",
+        description: "Süzme yoğurt, dövme buğday ve nohut ile yapılan, soğuk servis edilen ferahlatıcı bir çorba.",
         imageUrl: "/images/lebeni.png",
         category: "Çorba",
         isFeatured: false,
@@ -234,75 +228,71 @@ export const dishes: Dish[] = [
             cookTime: "40 dk",
             servings: "6 Kişilik",
             ingredients: [
-                "1 su bardağı dövme buğday (aşurelik)",
-                "1/2 su bardağı nohut",
+                "1 su bardağı dövme buğday",
+                "1 su bardağı nohut",
                 "1 kg süzme yoğurt",
-                "Su",
-                "Tuz"
+                "Tuz",
+                "Su"
             ],
             instructions: [
-                "Buğday ve nohudu akşamdan ıslatın.",
-                "Ertesi gün yumuşayana kadar haşlayın ve soğumaya bırakın.",
-                "Yoğurdu su ile ayran kıvamına getirin (çok sulu olmasın).",
-                "Haşlanmış buğday ve nohudu yoğurda ekleyin.",
-                "Tuzunu ayarlayıp soğuk servis yapın."
+                "Buğday ve nohudu haşlayın.",
+                "Yoğurdu suyla açıp ayran kıvamına getirin.",
+                "Haşlanmış bakliyatları ekleyip karıştırın.",
+                "Soğuk olarak servis yapın, üzerine nane serpebilirsiniz."
             ]
         }
     },
     {
         id: "tirit",
         name: "Tirit",
-        description: "Bayat ekmeklerin et suyu ile ıslatılıp üzerine didiklenmiş et ve yoğurt eklenmesiyle yapılan doyurucu bir yemek.",
+        description: "Kemik suyuna batırılmış tırnaklı ekmek üzerine didiklenmiş et ve sarımsaklı yoğurt dökülerek hazırlanan doyurucu bir sabah yemeği.",
         imageUrl: "/images/tirit.png",
         category: "Ana Yemek",
         isFeatured: false,
+        story: "Genellikle sabah erken saatlerde yenen, düğünlerin ve bayramların vazgeçilmezi olan Tirit, bereketi ve paylaşmayı simgeler.",
         recipe: {
             prepTime: "20 dk",
-            cookTime: "120 dk",
+            cookTime: "3 saat",
             servings: "6 Kişilik",
             ingredients: [
-                "500 gr kemikli kuzu eti",
-                "2 adet bayat tırnaklı ekmek",
-                "2 su bardağı yoğurt",
-                "3 diş sarımsak",
-                "1 yemek kaşığı tereyağı",
-                "Pul biber"
+                "1 kg kemikli kuzu eti",
+                "4 adet tırnaklı ekmek",
+                "Sarımsaklı yoğurt",
+                "Limon",
+                "Nane"
             ],
             instructions: [
-                "Eti bol suda iyice haşlayın, etleri kemiklerinden ayırıp didikleyin.",
-                "Ekmekleri küp küp doğrayıp servis tabağına alın.",
-                "Sıcak et suyu ile ekmekleri ıslatın.",
-                "Üzerine sarımsaklı yoğurdu dökün.",
-                "Didiklenmiş etleri yoğurdun üzerine yerleştirin.",
-                "Tereyağında pul biberi yakıp üzerine gezdirin."
+                "Eti kemiğiyle birlikte uzun süre haşlayın, suyunu ayırın.",
+                "Eti didikleyin.",
+                "Ekmekleri doğrayıp tabaklara koyun, üzerine sıcak et suyunu gezdirin.",
+                "Didiklenmiş etleri ve sarımsaklı yoğurdu ekleyin.",
+                "Limon suyu sıkıp servis yapın."
             ]
         }
     },
     {
         id: "billuriye",
         name: "Billuriye",
-        description: "Tel kadayıfın bol fıstıkla buluştuğu, şerbetli ama çıtır çıtır kalan özel bir tatlı.",
+        description: "Tel kadayıfın fıstıkla buluştuğu, nar gibi kızarmış şerbetli tatlı.",
         imageUrl: "/images/billuriye.png",
         category: "Tatlı",
         isFeatured: true,
         recipe: {
             prepTime: "30 dk",
-            cookTime: "40 dk",
+            cookTime: "30 dk",
             servings: "8 Kişilik",
             ingredients: [
                 "500 gr tel kadayıf",
                 "250 gr tereyağı",
-                "300 gr toz antep fıstığı",
-                "Şerbeti için: 3 su bardağı şeker, 2.5 su bardağı su, limon suyu"
+                "250 gr Antep fıstığı (çekilmiş)",
+                "Şerbet için: 3 su bardağı şeker, 3 su bardağı su"
             ],
             instructions: [
-                "Kadayıfları didikleyin.",
-                "Tepsiyi yağlayıp kadayıfın yarısını bastırarak döşeyin.",
-                "Üzerine bolca fıstık serpin.",
-                "Kalan kadayıfı üzerine kapatıp tekrar bastırın.",
-                "Eritilmiş tereyağını üzerine gezdirin.",
-                "Kısık ateşte veya fırında nar gibi kızarana kadar pişirin.",
-                "Ilık tatlıya ılık şerbeti dökün."
+                "Kadayıfı didikleyin ve erimiş tereyağı ile harmanlayın.",
+                "Tevsiye yarısını döşeyip bastırın.",
+                "Bol fıstık serpin.",
+                "Kalan kadayıfı üzerine kapatıp bastırın.",
+                "Fırında kızartın, ılık şerbeti dökün."
             ]
         }
     }
